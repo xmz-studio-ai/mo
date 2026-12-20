@@ -1,0 +1,8 @@
+# 构建产物
+/build/
+/mo
+*.o
+
+# 编辑器
+*.swp
+.DS_Store
